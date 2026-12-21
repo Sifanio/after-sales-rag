@@ -1,0 +1,10 @@
+[
+  {"name":"UK 旧版末日","site":"UK","orderDate":"2026-06-30","question":"多久可以退货？","expectedId":"uk-v1-return"},
+  {"name":"UK 新版首日","site":"UK","orderDate":"2026-07-01","question":"多久可以退货？","expectedId":"uk-v2-return"},
+  {"name":"DE 站点限定","site":"DE","orderDate":"2026-07-01","question":"多久可以退货？","expectedId":"de-v2-return"},
+  {"name":"DE 旧版","site":"DE","orderDate":"2026-03-12","question":"退货期限？","expectedId":"de-v1-return"},
+  {"name":"UK 破损举证","site":"UK","orderDate":"2026-07-01","question":"破损需要哪些照片？","expectedId":"uk-v2-damage"},
+  {"name":"DE 破损举证","site":"DE","orderDate":"2026-02-01","question":"破损需要哪些照片？","expectedId":"de-v1-damage"},
+  {"name":"问题无条款","site":"UK","orderDate":"2026-07-01","question":"保价差价怎么计算？","expectedReview":true},
+  {"name":"政策已失效","site":"DE","orderDate":"2027-01-01","question":"退货期限？","expectedReview":true}
+]

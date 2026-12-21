@@ -1,0 +1,7 @@
+/target/
+/demo/
+/data/
+/.idea/
+/.vscode/
+/.env
+*.iml

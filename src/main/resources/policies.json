@@ -1,0 +1,10 @@
+[
+  {"id":"uk-v1-return","site":"UK","version":"UK-2026-H1","validFrom":"2026-01-01","validUntil":"2026-07-01","source":"英国站政策示例（上半年）","page":1,"text":"从订单日期起 14 个自然日内，可提交普通退货申请。","keywords":["退货","多少天","期限","14天","14 天"]},
+  {"id":"uk-v1-damage","site":"UK","version":"UK-2026-H1","validFrom":"2026-01-01","validUntil":"2026-07-01","source":"英国站政策示例（上半年）","page":2,"text":"处理运输破损时，客服应收集外箱照片与商品破损照片。","keywords":["破损","照片","坏了","举证"]},
+  {"id":"uk-v2-return","site":"UK","version":"UK-2026-H2","validFrom":"2026-07-01","validUntil":"2027-01-01","source":"英国站政策示例（下半年）","page":1,"text":"从订单日期起 30 个自然日内，可提交普通退货申请。","keywords":["退货","多少天","期限","30天","30 天"]},
+  {"id":"uk-v2-damage","site":"UK","version":"UK-2026-H2","validFrom":"2026-07-01","validUntil":"2027-01-01","source":"英国站政策示例（下半年）","page":2,"text":"处理运输破损时，客服应收集外箱、物流标签与破损部位三张照片。","keywords":["破损","照片","坏了","举证"]},
+  {"id":"de-v1-return","site":"DE","version":"DE-2026-H1","validFrom":"2026-01-01","validUntil":"2026-07-01","source":"德国站政策示例（上半年）","page":1,"text":"从订单日期起 15 个自然日内，可提交普通退货申请。","keywords":["退货","多少天","期限","15天","15 天"]},
+  {"id":"de-v1-damage","site":"DE","version":"DE-2026-H1","validFrom":"2026-01-01","validUntil":"2026-07-01","source":"德国站政策示例（上半年）","page":2,"text":"客服应收集商品破损照片和物流面单照片。","keywords":["破损","照片","坏了","举证"]},
+  {"id":"de-v2-return","site":"DE","version":"DE-2026-H2","validFrom":"2026-07-01","validUntil":"2027-01-01","source":"德国站政策示例（下半年）","page":1,"text":"从订单日期起 21 个自然日内，可提交普通退货申请。","keywords":["退货","多少天","期限","21天","21 天"]},
+  {"id":"de-v2-damage","site":"DE","version":"DE-2026-H2","validFrom":"2026-07-01","validUntil":"2027-01-01","source":"德国站政策示例（下半年）","page":2,"text":"客服应收集外箱与破损部位照片，并登记受损商品件数。","keywords":["破损","照片","坏了","举证"]}
+]
